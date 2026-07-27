@@ -19,3 +19,9 @@ escrever nenhuma linha de código de programação.
 
 > 💡 Dica: um bom README é a porta de entrada de qualquer projeto. Ele explica **o que é**
 > o projeto e **como usá-lo**.
+
+## Licença
+
+Este exercício usa a licença **CC BY 4.0 (Atribuição)** porque o objetivo do manual é ser
+compartilhado e reaproveitado livremente pela comunidade, exigindo apenas que o crédito
+original seja mantido.
